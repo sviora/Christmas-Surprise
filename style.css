@@ -1,0 +1,155 @@
+css * {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: black;
+}
+
+.player {
+  background-color: white;
+  width: 330px;
+  height: 190px;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  left: 50%;
+  top: 50%;
+  border-radius: 8px;
+  box-shadow: 0 8px 0 0 #cccccc;
+}
+
+.record {
+  height: 175px;
+  width: 175px;
+  background-color: grey;
+  border-radius: 50%;
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.record:before,
+.record:after {
+  position: absolute;
+  content: "";
+  border: 5px solid transparent;
+  border-top-color: darkgrey;
+  border-bottom-color: darkgrey;
+  border-radius: 50%;
+}
+
+.record:before {
+  height: 135px;
+  width: 135px;
+}
+
+.record:after {
+  height: 95px;
+  width: 95px;
+}
+
+.label {
+  background-color: blue;
+  height: 15px;
+  width: 15px;
+  border: 20px solid cornflowerblue;
+  border-radius: 50%;
+}
+
+.tone-arm {
+  height: 90px;
+  width: 6px;
+  background-color: silver;
+  position: absolute;
+  top: 25px;
+  right: 95px;
+  transition: 1s;
+  transform-origin: top;
+}
+
+.control {
+  background-color: grey;
+  height: 17px;
+  width: 17px;
+  border: 10px solid darkgrey;
+  border-radius: 50%;
+  position: absolute;
+  top: -16px;
+  left: -16px;
+}
+
+.tone-arm:before {
+  content: "";
+  height: 40px;
+  width: 6px;
+  background-color: silver;
+  position: absolute;
+  transform: rotate(30deg);
+  bottom: -36px;
+  right: 10px;
+}
+
+.tone-arm:after {
+  content: "";
+  position: absolute;
+  height: 0;
+  width: 10px;
+  border-top: 18px solid black;
+  border-left: 2px solid transparent;
+  border-right: 2px solid transparent;
+  top: 100px;
+  right: 12.5px;
+  transform: rotate(30deg);
+}
+
+.btn {
+  height: 28px;
+  width: 28px;
+  background-color: grey;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 20px;
+  right: 30px;
+  border: 3.5px solid lightgrey;
+  outline: none;
+  cursor: pointer;
+}
+.tone-arm.play {
+  transform: rotate(26deg);
+}
+
+.record.spin {
+  animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.song-title {
+  color: rgb(255, 255, 255);
+  font-family: sans-serif;
+  font-size: 18px;
+  letter-spacing: 1px;
+  position: absolute;
+  top: calc(50% - 140px);
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+
+.song-subtitle {
+  color: #ffffff;
+  font-family: sans-serif;
+  font-size: 14px;
+  position: absolute;
+  top: calc(50% + 125px);
+  left: 0;
+  right: 0;
+  text-align: center;
+}
